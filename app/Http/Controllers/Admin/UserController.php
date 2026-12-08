@@ -21,18 +21,7 @@ class UserController extends Controller
         $users = User::with(['role', 'admin', 'facilitator', 'parentData'])
             ->orderBy('id')
             ->get();
-        //dd(request()->all());
-
         return view('admin.user.index', compact('users'));
-    }
-    /**
-     * Show the form for creating a new resource.
-     */
-    public function create()
-    {
-        $roles = Role::orderBy('nama')->get();
-
-        return view('admin.user.create', compact('roles'));
     }
 
     /**
@@ -41,7 +30,6 @@ class UserController extends Controller
 
     public function store(UserRequest $request)
     {
-
 
         User::create([
             'id'       => GenerateId::make(User::class, 'USR'),

@@ -52,10 +52,7 @@
                 <i class="fas fa-users"></i>
             </div>
         </div>
-
     </div>
-
-
 </div>
 
 @stop

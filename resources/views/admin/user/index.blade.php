@@ -5,12 +5,8 @@
     <h1>
         <i class="fas fa-users"></i>
         Master User
-        
+
     </h1>
-    <a href="{{ route('admin.users.create') }}" class="btn btn-primary">
-        <i class="fas fa-plus"></i>
-        Tambah User
-    </a>
 </div>
 @stop
 

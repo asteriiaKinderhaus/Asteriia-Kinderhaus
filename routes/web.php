@@ -1,7 +1,6 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use Illuminate\Support\Facades\Mail;
 
 // Dashboard
 use App\Http\Controllers\Admin\DashboardController as AdminDashboardController;
@@ -37,16 +36,6 @@ use App\Http\Controllers\Parent\AttendanceController as ParentAttendanceControll
 
 Route::get('/', function () {
     return redirect()->route('login');
-});
-
-Route::get('/test-email', function () {
-
-    Mail::raw('Ini adalah email percobaan dari Asteriia Kinderhaus.', function ($message) {
-        $message->to('ariwibowo0702@gmail.com')
-            ->subject('Test Email Laravel');
-    });
-
-    return 'Email berhasil dikirim.';
 });
 /*
 |--------------------------------------------------------------------------

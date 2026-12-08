@@ -79,17 +79,6 @@
                                 class="btn btn-warning btn-sm">
                                 <i class="fas fa-edit"></i>
                             </a>
-                            <form action="{{ route('admin.parents.destroy',$parent->id) }}"
-                                method="POST"
-                                style="display:inline-block">
-                                @csrf
-                                @method('DELETE')
-                                <button
-                                    class="btn btn-danger btn-sm"
-                                    onclick="return confirm('Delete this data?')">
-                                    <i class="fas fa-trash"></i>
-                                </button>
-                            </form>
                         </td>
                     </tr>
                     @endforeach
